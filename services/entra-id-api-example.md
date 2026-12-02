@@ -3,7 +3,7 @@ This example was created by Microsoft to allow us to understand better the diffe
 
 We initially thought we would need the On Behalf workflow for calling the Mediaflux API.  Instead we are using a custom set of interactions that were created by Architecta.
 
-This documentation exists to allow others to play with the workflow int he future, but there is currently no application that implements this.
+This documentation exists to allow others to play with the workflow in the future, but there is currently no application that implements this.
 
 # Installing the code on your desktop
 The code example [exists in our pulibrary github](https://github.com/pulibrary/library-entra-poc).  
@@ -13,7 +13,7 @@ We created a fork because we did not have permissions to run some of the command
    ```
    git clone git@github.com:pulibrary/library-entra-poc.git
    ```
-1. Run the commands in [run-it-locally-docker](https://github.com/pulibrary/library-entra-poc#run-it-locally-docker) to do the inital setup
+1. Run the commands in [run-it-locally-docker](https://github.com/pulibrary/library-entra-poc#run-it-locally-docker) to do the initial setup
 1. Change the modes to be entra in .env file
    ```
    PORTAL_AUTH_MODE=entra          # cas | entra
